@@ -111,6 +111,8 @@ commit 訊息的查核紀錄裡，除了 22 縣市，再加一行「兒童劇／
 - 金門閱讀活動：https://cabkc.kinmen.gov.tw/activitysoonlist?uid=74
 - 新竹市觀光活動：https://tourism.hccg.gov.tw/events/
 - 國資圖活動平台（臺中）：https://activity.nlpi.edu.tw/
+- 臺南市文化局每月藝文活動 RSS（2026-11-30 實測，一頁多筆；詳細頁常出錯，用 RSS 內容＋新營文化中心等場館頁查證）：https://culture.tainan.gov.tw/shared/act_month_xml
+- 基隆市表演藝術網（基隆表演藝術中心節目列表，2026-11-30 實測）：https://klpas.klcg.gov.tw/default.aspx
 
 ### 已知讀不到的（不要浪費次數直接抓，改用 WebSearch 看標題或找新聞稿）
 Facebook、Threads、BeClass（整站錯誤）、twmarket.tw、宜蘭縣府 e-land.gov.tw、苗栗文觀局 mlc.gov.tw 與縣圖、南投文化局 nthcc.gov.tw、屏東縣府行事曆 calendar.pthg.gov.tw 與文化處、嘉義縣府與縣圖、澎湖縣府與文化局、連江縣府、花蓮縣圖。
